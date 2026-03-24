@@ -1,0 +1,8 @@
+fastapi
+uvicorn
+pydantic
+groq
+faiss-cpu
+pandas
+numpy
+sentence-transformers
